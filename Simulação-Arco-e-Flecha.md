@@ -1,1 +1,1 @@
-Desenvolvido por Gustavo, Gabriel e Bruno
+Desenvolvido por Roberta, Gabriel e Bruno

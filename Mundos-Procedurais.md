@@ -4,7 +4,7 @@ Desenvolvido por Murilo Bezerra
 
 # Procedural Mesh
 
-Procedural Mesh é um componente de Unreal que pode ser anexado à um ator, com esse componente é possível criar e manipular a Mesh e as vértices. 
+A geração procedural do terreno e dos objetos é feito através do componente Procedural Mesh que pode ser anexado à um ator, com esse componente é possível criar e manipular as Mesh e vértices de um ator. O ator pode possuir mais de uma mesh, isso é denominada section e podem ser acessada por seu índice.
 
 # Create Mesh Section
 

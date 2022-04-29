@@ -42,8 +42,22 @@ Ele controla a câmera no eixo Y.
 
 # Sistema de bhop simplificado
 
-![](https://i.imgur.com/gA0SOhM.png)
+![](https://i.imgur.com/0XwuCUr.png)
 
 InputAction Jump lê quando o jogador realiza o input associado ao pulo, definido como barra de espaço.
 ![](https://i.imgur.com/IuwRy7d.png)
+Edit -> Project Settings -> Input -> Bindings, Action Mappings
+
+**Pulando e impedindo o jogador de pular no ar:**
+isFalling detecta se o jogador está no ar, ou seja, se já está pulando. Ele pega como input o componente do bp_mainChar CharacterMovement. Ele retorna uma bool.
+Ao ser pressionado, InputAction Jump passa para um Branch, que recebe uma bool. No caso, a bool de retorno do isFalling. O branch retorna true ou false. Se retornar true, nada acontece, pois o personagem não pode pular. Se retornar false, chama a função Jump que faz o personagem pular.Jump é uma função pronta. A força do pulo é controlada no campo Jump Z velocity do componente Character Movement.
+
+
+
+
+
+
+
+
+
 

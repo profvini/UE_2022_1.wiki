@@ -151,6 +151,32 @@ Esse esquema de blueprint vai fazer com que ao entrar nessa caixa de colisão, o
 
 Para fazer com que o som de vento volte após o player sair da caverna, basta selecionar novamente o Box Trigger no mundo, e chamar um "End Overlap" ao invés do Begin Overlap que usamos antes.
 
+![image](https://user-images.githubusercontent.com/79868688/168150754-b32059fb-2f43-42f3-b9b2-e8b966bf8f1e.png)
+
+Agora podemos copiar e colar as funções do esquema de cima, porém vamos trocar de lugar os sons, para que assim, o som de caverna seja trocado pelo som de vento.
+
+![image](https://user-images.githubusercontent.com/79868688/168150802-3fa9e955-40ee-4d4b-96a5-a2eb2e714833.png)
+
+BÔNUS - Adicionar efeito de eco dentro da caverna
+A maneira de adicionar algum efeito sonoro à sua caixa de colisão, é bem simples. Primeiro, vamos na nossa pasta de efeitos sonoros, e vamos criar um "Reverb Effet"
+
+![image](https://user-images.githubusercontent.com/79868688/168150863-1b8328ce-fe10-4bd4-9543-70485b8c3fdc.png)
+
+Após isso, vamos adicionar um "Audio Volume" no mundo. Pode ser um pouco complicado de ver, mas vamos coloca-lo no mesmo lugar da Box Trigger.
+
+![image](https://user-images.githubusercontent.com/79868688/168150888-a3943e6d-2dcd-401e-a101-96dcd73e7180.png)
+
+Dentro dos detalhes do Audio Volume, na aba "Reverb" vamos adicionar o Reverb que criamos na nossa pasta de efeitos sonoros.
+
+![image](https://user-images.githubusercontent.com/79868688/168150955-da42770f-bbaf-46d9-8657-6ebc329b8c69.png)
+
+Agora você pode brincar com os valores do Reverb e deixa-los como você preferir.
+
+Link para música do boss: https://youtu.be/trl_KFT3uLs
+
+
+
+
 
 
 

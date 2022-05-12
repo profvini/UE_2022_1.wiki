@@ -100,7 +100,7 @@ Para finalizar, vamos adicionar os efeitos sonoros, puxando cada um de seu devid
 
 Neste exemplo usamos apenas 3 tipos diferentes de passos, mas isso pode ser aplicado com muito mais variações.
 
-**2 - Transição de som ambiente de acordo com o cenário**
+### _**2 - Transição de som ambiente de acordo com o cenário**_
 
 Neste exemplo, vamos utilizar dois efeitos sonoros diferentes, um para quando o player estiver do lado de fora e outro quando o player estiver dentro da caverna.
 
@@ -160,7 +160,7 @@ Agora podemos copiar e colar as funções do esquema de cima, porém vamos troca
 
 ![image](https://user-images.githubusercontent.com/79868688/168150802-3fa9e955-40ee-4d4b-96a5-a2eb2e714833.png)
 
-**BÔNUS - Adicionar efeito de eco dentro da caverna**
+### _**BÔNUS - Adicionar efeito de eco dentro da caverna**_
 
 A maneira de adicionar algum efeito sonoro à sua caixa de colisão, é bem simples. Primeiro, vamos na nossa pasta de efeitos sonoros, e vamos criar um "Reverb Effet"
 

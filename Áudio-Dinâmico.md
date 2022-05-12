@@ -1,8 +1,8 @@
 Projeto Unreal 4 de Johann Alfeu, Emiliano e Gabriel Matusiak
 
-#ÁUDIO DINÂMICO:
+**ÁUDIO DINÂMICO:**
 
-1 - Som de passos variados para superfícies diferentes
+**1 - Som de passos variados para superfícies diferentes**
 Primeiramente, precisamos buscar os efeitos sonoros que pretendemos usar no nosso projeto, você pode pesquisar em sites de efeitos sonoros ou gravar eles você mesmo, lembre-se também de procurar as variações para esses passos, no exemplo em que vamos trabalhar, vamos usar 3 tipos diferentes de passo para 3 materiais diferentes.
 
 Logo após conseguir esses efeitos sonoros, vamos adicioná-los ao nosso projeto, para fazer isso, basta arrastar os arquivos para alguma pasta dentro do seu projeto.
@@ -99,7 +99,7 @@ Para finalizar, vamos adicionar os efeitos sonoros, puxando cada um de seu devid
 
 Neste exemplo usamos apenas 3 tipos diferentes de passos, mas isso pode ser aplicado com muito mais variações.
 
-2 - Transição de som ambiente de acordo com o cenário
+**2 - Transição de som ambiente de acordo com o cenário**
 Neste exemplo, vamos utilizar dois efeitos sonoros diferentes, um para quando o player estiver do lado de fora e outro quando o player estiver dentro da caverna.
 
 ![image](https://user-images.githubusercontent.com/79868688/168149545-b0f978b4-ad88-4b5b-9480-1683bdb70f5f.png)
@@ -158,7 +158,7 @@ Agora podemos copiar e colar as funções do esquema de cima, porém vamos troca
 
 ![image](https://user-images.githubusercontent.com/79868688/168150802-3fa9e955-40ee-4d4b-96a5-a2eb2e714833.png)
 
-BÔNUS - Adicionar efeito de eco dentro da caverna
+**BÔNUS - Adicionar efeito de eco dentro da caverna**
 A maneira de adicionar algum efeito sonoro à sua caixa de colisão, é bem simples. Primeiro, vamos na nossa pasta de efeitos sonoros, e vamos criar um "Reverb Effet"
 
 ![image](https://user-images.githubusercontent.com/79868688/168150863-1b8328ce-fe10-4bd4-9543-70485b8c3fdc.png)

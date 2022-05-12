@@ -1,8 +1,8 @@
 Projeto Unreal 4 de Johann Alfeu, Emiliano e Gabriel Matusiak
 
-**ÁUDIO DINÂMICO:**
 
-**1 - Som de passos variados para superfícies diferentes**
+
+### _**1 - Som de passos variados para superfícies diferentes**_
 
 Primeiramente, precisamos buscar os efeitos sonoros que pretendemos usar no nosso projeto, você pode pesquisar em sites de efeitos sonoros ou gravar eles você mesmo, lembre-se também de procurar as variações para esses passos, no exemplo em que vamos trabalhar, vamos usar 3 tipos diferentes de passo para 3 materiais diferentes.
 
